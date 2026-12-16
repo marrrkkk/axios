@@ -18,3 +18,4 @@ docs/.vitepress/cache
 openspec/
 .opencode/
 .codex/
+.shrike/
